@@ -1,0 +1,23 @@
+{
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y",
+        "@playwright/mcp@latest",
+        "--headless", "--isolated"]
+    },
+    "firecrawl": {
+      "type": "local",
+      "command": ["npx", "-y",
+        "firecrawl-mcp@latest"],
+      "environment": {
+        "FIRECRAWL_API_URL":
+          "http://localhost:3002"
+      }
+    }
+  },
+  "permission": {
+    "bash": "deny",
+    "webfetch": "deny"
+  }
+}

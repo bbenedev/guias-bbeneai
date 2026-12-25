@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corto 34 — Cookies vs localStorage vs sessionStorage</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 720px; line-height: 1.45; }
+  code, output { background: #f3f3f3; padding: .1rem .35rem; border-radius: 4px; word-break: break-all; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #999; padding: .5rem; text-align: left; vertical-align: top; }
+  button { margin-right: .5rem; padding: .5rem 1rem; }
+  input { padding: .5rem; width: 60%; }
+</style>
+</head>
+<body>
+<h1>Cookies vs localStorage vs sessionStorage</h1>
+<p>Mismo valor, clave <code>demo34</code>, guardado en los tres. Después míralo en las herramientas de desarrollo.</p>
+
+<label for="valor">Valor a guardar:</label>
+<input id="valor" value="hola-demo-34">
+<p>
+  <button id="guardar" type="button">Guardar en los tres</button>
+  <button id="limpiar" type="button">Limpiar los tres</button>
+</p>
+
+<table>
+  <thead>
+    <tr><th>Mecanismo</th><th>Valor actual</th><th>Cómo se lee en consola</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cookie</td>
+      <td><output id="salida-cookie">(vacío)</output></td>
+      <td><code>document.cookie</code></td>
+    </tr>
+    <tr>
+      <td>localStorage</td>
+      <td><output id="salida-local">(vacío)</output></td>
+      <td><code>localStorage.getItem('demo34')</code></td>
+    </tr>
+    <tr>
+      <td>sessionStorage</td>
+      <td><output id="salida-sesion">(vacío)</output></td>
+      <td><code>sessionStorage.getItem('demo34')</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Recarga la página en esta pestaña: el valor sigue. Abre una pestaña nueva (sin duplicar) y carga esta misma dirección: <code>sessionStorage</code> vuelve vacío; la cookie y localStorage siguen (la cookie vence a la hora en esta demo). Si el navegador restaura una pestaña cerrada, la sesión puede volver.</p>
+
+<script>
+const CLAVE = 'demo34';
+
+function leerCookie() {
+  const partes = document.cookie ? document.cookie.split('; ') : [];
+  for (const parte of partes) {
+    const i = parte.indexOf('=');
+    if (i > 0 && parte.slice(0, i) === CLAVE) {
+      return decodeURIComponent(parte.slice(i + 1));
+    }
+  }
+  return null;
+}
+
+function mostrar() {
+  document.getElementById('salida-cookie').textContent =
+    leerCookie() ?? '(vacío)';
+  document.getElementById('salida-local').textContent =
+    localStorage.getItem(CLAVE) ?? '(vacío)';
+  document.getElementById('salida-sesion').textContent =
+    sessionStorage.getItem(CLAVE) ?? '(vacío)';
+}
+
+document.getElementById('guardar').addEventListener('click', () => {
+  const valor = document.getElementById('valor').value;
+  localStorage.setItem(CLAVE, valor);
+  sessionStorage.setItem(CLAVE, valor);
+  // Sin Secure: esta demo corre por http://127.0.0.1. En producción va con Secure + HttpOnly desde el servidor.
+  document.cookie = CLAVE + '=' + encodeURIComponent(valor) +
+    '; max-age=3600; path=/; SameSite=Lax';
+  mostrar();
+});
+
+document.getElementById('limpiar').addEventListener('click', () => {
+  localStorage.removeItem(CLAVE);
+  sessionStorage.removeItem(CLAVE);
+  document.cookie = CLAVE + '=; max-age=0; path=/; SameSite=Lax';
+  mostrar();
+});
+
+mostrar();
+</script>
+</body>
+</html>
