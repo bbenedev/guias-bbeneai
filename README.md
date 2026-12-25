@@ -15,6 +15,8 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **GRATIS** | [5 IAs gratis que reemplazan apps pagas — links](gratis/) | — |
 | **CHROME** | [Cómo activar Claude en tu Chrome (la IA que usa tu navegador)](chrome/) | — |
 | **CRÍTICO** | [Prompt Crítico — para que la IA deje de darte la razón](prompt-critico/) | — |
+| **DESCONECTADO** | [Una IA en tu computadora, sin internet](desconectado/) | — |
+| **SOSPECHOSO** | [Que una IA revise el mensaje antes de que toques el enlace](sospechoso/) | — |
 
 ## Programación
 
@@ -33,6 +35,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **PAQUETE** | [Checklist antes de instalar lo que te sugirió la IA](paquete/) | — |
 | **SECRETOS** | [Gitleaks en 2 minutos](secretos/) | — |
 | **REVISAR** | [Checklist: revisar código hecho con IA antes de publicarlo](revisar/) | — |
+| **CONECTA** | [Qué programas de tu computadora están conectados ahora](conecta/) | — |
+| **PENTEST** | [Pídele a una IA que audite tu código](pentest/) | — |
+| **DRUPAL** | [Revisa si tu sitio tiene la falla CVE-2026-132165](drupal/) | — |
 
 ## Seguridad y privacidad
 
@@ -50,6 +55,23 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **FAMILIA** | [Cómo frenar la estafa de la voz clonada](familia/) | — |
 | **DEEPFAKE** | [Protocolo anti estafa para tu equipo](deepfake/) | — |
 | **PROTOCOLO** | [Protocolo antifraude con deepfakes (para tu equipo o tu familia)](protocolo/) | — |
+| **CIFRADO** | [Telnet contra SSH: mira tu clave viajar por la red](cifrado/) | `telnet_demo.py`, `relay_demo.py`, `cliente_telnet.py` |
+| **ENTROPIA** | [Frase larga contra clave corta y complicada](entropia/) | `calcular.py` |
+| **EXPUESTA** | [Revisa si tu contraseña se filtró, sin enviarla](expuesta/) | `revisar.py` |
+| **GESTOR** | [Revisa las contraseñas que guardaste en Chrome](gestor/) | — |
+| **DOSPASOS** | [Ponle un PIN a tu WhatsApp](dospasos/) | — |
+| **PIN** | [Bloquea la SIM de tu celular](pin/) | — |
+| **PERDIDO** | [Encuentra, bloquea o borra tu celular a distancia](perdido/) | — |
+| **EXIF** | [Quita la ubicación de tus fotos antes de compartirlas](exif/) | — |
+| **FOTOIA** | [Pistas para saber si una foto la hizo una IA](fotoia/) | — |
+| **LINK** | [El enlace que parece PayPal y no lo es](link/) | `letras.py` |
+| **CANDADO** | [Por qué el candado no significa que el sitio sea confiable](candado/) | — |
+| **TIENDA** | [Revisa la edad de una tienda antes de pagar](tienda/) | `edad_dominio.py` |
+| **RETENIDO** | [El SMS del paquete que no puedes tocar](retenido/) | `edad_dominio.py` |
+| **GIFT** | [Si te piden pagar con tarjetas de regalo, es estafa](gift/) | — |
+| **ESCANEA** | [Lee un QR antes de abrirlo](escanea/) | `leer_qr.py` |
+| **PORTAL** | [Qué ve quien administra un WiFi público](portal/) | — |
+| **WIFI** | [Mira la clave de una red que ya guardaste](wifi/) | — |
 
 ## Bajar todo
 
