@@ -12,7 +12,7 @@ Por qué existe: Veracode (primavera 2026, más de 150 modelos) encontró que el
 
 ## 3. Mostrar datos en la página (XSS)
 - [ ] Busca `innerHTML`, `outerHTML`, `document.write`, `insertAdjacentHTML`, `dangerouslySetInnerHTML`, `v-html`, `{{{ }}}` y `|safe`. Si el dato viene de un usuario, cámbialo por `textContent` o usa el escapado del framework.
-- [ ] Si de verdad necesitas HTML del usuario, pásalo por un sanitizador mantenido (DOMPurify en el navegador, bleach o nh3 en Python).
+- [ ] Si de verdad necesitas HTML del usuario, pásalo por un sanitizador mantenido (DOMPurify en el navegador, nh3 en Python).
 - [ ] Configura una Content-Security-Policy: `script-src 'self'`, sin `unsafe-inline`.
 - [ ] Las cookies de sesión tienen `HttpOnly`, `Secure` y `SameSite=Lax` o `Strict`. Así, aunque haya XSS, un script no puede leer la sesión.
 

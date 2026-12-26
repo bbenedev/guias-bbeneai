@@ -1,6 +1,6 @@
 # Protocolo antifraude con deepfakes (para tu equipo o tu familia)
 
-El caso: en 2024, un empleado de finanzas de Arup en Hong Kong recibió un mensaje del "director financiero" que pedía una transacción secreta. Sospechó que era phishing. Después entró a una videollamada donde el director y varios colegas se veían y sonaban como siempre, pero todos eran deepfakes. Hizo 15 transferencias por unos 25 millones de dólares y lo descubrió recién al consultar con la casa central (CNN, policía de Hong Kong).
+El caso: en 2024, un empleado de finanzas de Arup en Hong Kong recibió un mensaje del "director financiero" que pedía una transacción secreta. Sospechó que era phishing. Después entró a una videollamada donde el director y varios colegas se veían y sonaban como siempre, pero todos eran deepfakes. Hizo 15 transferencias por unos 25 millones de dólares y lo descubrió al consultar con la casa central (CNN, policía de Hong Kong).
 
 **La lección:** no intentes detectar el deepfake a simple vista. Ten un procedimiento que funcione aunque el deepfake sea perfecto.
 
@@ -13,7 +13,7 @@ El caso: en 2024, un empleado de finanzas de Arup en Hong Kong recibió un mensa
 6. **Nadie se enoja por verificar.** Por escrito: ningún directivo va a sancionar a alguien por cortar una llamada para confirmar.
 
 ## Para la familia
-1. **Palabra clave familiar.** Acordada en persona, para emergencias del tipo "estoy preso, mándame plata". Si la persona no la sabe, se corta.
+1. **Palabra clave familiar.** Acordada en persona, para emergencias del tipo "estoy preso, mándame dinero". Si la persona no la sabe, se corta.
 2. **Corta y llama tú** al número de siempre de esa persona, aunque la voz suene igual.
 3. **Hazle una pregunta que no esté en internet:** algo que solo esa persona sepa.
 4. **Cuida tu voz y tu cara.** Cuantos más audios y videos tuyos haya en público, más fácil es clonarte. Revisa la privacidad de tus redes.

@@ -23,7 +23,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corto 34 — Cookies vs localStorage vs sessionStorage</title>
+<title>Cookies vs localStorage vs sessionStorage</title>
 <style>
   body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 720px; line-height: 1.45; }
   code, output { background: #f3f3f3; padding: .1rem .35rem; border-radius: 4px; word-break: break-all; }

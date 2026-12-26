@@ -199,7 +199,7 @@ print("web: repo independiente, sin import local compartido")
 FIN
 ````
 
-Guarda también el script que dibuja el árbol y hace la cuenta, en `demo/arbol.py`.
+Guarda también el script que dibuja el árbol y hace la cuenta, en `demo/arbol.py`. Si bajaste el repositorio, cópialo después de correr `crear.sh`: `cp arbol.py demo/`.
 
 ### `arbol.py`
 ```python

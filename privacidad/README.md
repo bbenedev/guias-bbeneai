@@ -1,4 +1,4 @@
-# 🔒 Guía PRIVACIDAD — 5 pasos para que nadie vea lo que navegas
+# 🔒 Guía PRIVACIDAD — 5 pasos para que se vea menos de lo que navegas
 
 El modo incógnito solo evita que se guarde el historial en tu dispositivo. Tu red WiFi, tu trabajo o tu proveedor de internet igual pueden ver qué sitios abres. Esto lo reduce:
 

@@ -2,7 +2,7 @@
 
 HyperFrames (github.com/heygen-com/hyperframes · ⭐ 93 mil · Apache 2.0, de HeyGen) convierte HTML y animaciones en MP4. Datos verificados el 01/12/2026.
 
-1. **Instala Node.js** (versión LTS) desde nodejs.org.
+1. **Instala Node.js** 22.19 o posterior desde nodejs.org, y **FFmpeg** desde ffmpeg.org.
 2. **Agrega HyperFrames a tu agente:** `npx skills add heygen-com/hyperframes`
    (o en Claude Code: `/plugin install hyperframes@claude-plugins-official`).
 3. **Pídeselo en lenguaje normal:** "Hazme un reel vertical de 25 segundos sobre X, fondo negro, títulos grandes, subtítulos palabra por palabra".

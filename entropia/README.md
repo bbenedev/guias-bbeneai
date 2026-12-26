@@ -13,7 +13,7 @@ Una clave como `messi10` cae todavía antes: está en todas las listas de claves
 
 ## Cómo crear tu frase
 
-1. Elige 5 palabras al azar, sin relación entre sí. Nada de equipos, cumpleaños ni frases de películas. Si las eliges tú, suelen ser predecibles: usa dados o el programa de abajo.
+1. Elige 5 palabras al azar, sin relación entre sí. Nada de equipos, cumpleaños ni frases de películas. Si las eliges tú, suelen ser predecibles: usa cinco dados y la lista de palabras de `https://www.eff.org/dice` (en inglés), o el generador de frases de tu gestor de contraseñas.
 2. Únelas con guiones o espacios, según lo que acepte el sitio.
 3. Usa una frase distinta en cada sitio y guárdala en un gestor de contraseñas.
 

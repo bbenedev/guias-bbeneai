@@ -44,6 +44,7 @@ Yo no usé `docker compose`: levanté las imágenes ya armadas de Firecrawl con 
 Para apagarlo: `docker compose down`.
 
 ## 5. Crea una carpeta con estos archivos
+Sal de `firecrawl` primero: `cd .. && mkdir equipo && cd equipo`.
 `opencode.json`
 ```json
 {

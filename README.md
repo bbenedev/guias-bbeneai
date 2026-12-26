@@ -24,7 +24,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 |---|---|---|
 | **NAVEGADOR** | [Cookie, localStorage y sessionStorage: la prueba](navegador/) | `index.html`, `servidor_cookie.py` |
 | **HUELLA** | [Hash y cifrado, probados en tu computadora](huella/) | `adivinar.py`, `con_sal.py`, `medir.py` |
-| **RUTA** | [El mismo endpoint en FastAPI y en Express](ruta/) | `main.py`, `index.js`, `medir.py` |
+| **RUTA** | [El mismo endpoint en FastAPI y en Express](ruta/) | `main.py`, `index.js`, `medir.py`, `validar.py` |
 | **CONSULTA** | [La misma pantalla con REST y con GraphQL](consulta/) | `datos.py`, `server_rest.py`, `server_graphql.py`, `comparar.py` |
 | **TABLA** | [La misma consulta en SQL y en documentos](tabla/) | `tareas.json`, `sqlite_demo.py`, `documentos_demo.py`, `comparar.py` |
 | **BLOQUE** | [¿Monolito o microservicios?](bloque/) | `mono.py`, `micro_tareas.py`, `micro_notificaciones.py`, `cliente_demo.py`, `medir.py` |
@@ -37,6 +37,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **REVISAR** | [Checklist: revisar código hecho con IA antes de publicarlo](revisar/) | — |
 | **CONECTA** | [Qué programas de tu computadora están conectados ahora](conecta/) | — |
 | **PENTEST** | [Pídele a una IA que audite tu código](pentest/) | — |
+| **CONSOLA** | [Cómo un programa de consola puede andar en una PC](consola/) | `juego.c`, `pieza.c` |
 | **DRUPAL** | [Revisa si tu sitio tiene la falla CVE-2026-132165](drupal/) | — |
 
 ## Seguridad y privacidad
@@ -69,6 +70,8 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **TIENDA** | [Revisa la edad de una tienda antes de pagar](tienda/) | `edad_dominio.py` |
 | **RETENIDO** | [El SMS del paquete que no puedes tocar](retenido/) | `edad_dominio.py` |
 | **GIFT** | [Si te piden pagar con tarjetas de regalo, es estafa](gift/) | — |
+| **DESCARGA** | [«GTA 6 para PC»: mira un archivo antes de abrirlo](descarga/) | `mirar.py`, `steam.py` |
+| — | [El programa del video de la estafa de MrBeast](pistas/) | `pistas.py` |
 | **ESCANEA** | [Lee un QR antes de abrirlo](escanea/) | `leer_qr.py` |
 | **PORTAL** | [Qué ve quien administra un WiFi público](portal/) | — |
 | **WIFI** | [Mira la clave de una red que ya guardaste](wifi/) | — |

@@ -38,7 +38,9 @@ if __name__ == "__main__":
     uvicorn.run(app, host="127.0.0.1", port=8000)
 ```
 ```bash
-pip install fastapi uvicorn
+python3 -m venv .venv
+source .venv/bin/activate
+pip install fastapi uvicorn httpx
 python main.py
 ```
 Abre `http://127.0.0.1:8000/docs`: la documentación ya está ahí y puedes probar la ruta.
@@ -195,9 +197,9 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 ```
-Con los dos servidores corriendo, uno por terminal:
+Con los dos servidores corriendo, uno por terminal, abre otra y activa el entorno:
 ```bash
-pip install httpx
+source .venv/bin/activate
 python medir.py http://127.0.0.1:8000/tareas
 python medir.py http://127.0.0.1:3001/tareas
 ```
