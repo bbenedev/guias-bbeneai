@@ -50,6 +50,10 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **EMOJI** | [Un emoji puede medir 7](emoji/) | — |
 | **FECHA** | [La fecha de un commit se puede cambiar](fecha/) | — |
 | **DISCO** | [Borraste un archivo grande y el disco sigue lleno](disco/) | `app.py` |
+| **DESHACER** | [Prueba git reset y git revert sin romper nada](deshacer/) | — |
+| **APAGAR** | [Prueba kill y kill -9 con un programa que guarda](apagar/) | `editor.py`, `terco.py`, `atrapar.py` |
+| **AGREGAR** | [Un símbolo o dos: `>` y `>>`, con pruebas](agregar/) | — |
+| **CENTAVOS** | [Float y Decimal en Python, con código](centavos/) | `suma.py`, `trampa.py`, `caja.py`, `medir.py`, `cerca.py` |
 
 ## Seguridad y privacidad
 
