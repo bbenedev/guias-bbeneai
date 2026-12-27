@@ -39,6 +39,17 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **PENTEST** | [Pídele a una IA que audite tu código](pentest/) | — |
 | **CONSOLA** | [Cómo un programa de consola puede andar en una PC](consola/) | `juego.c`, `pieza.c` |
 | **DRUPAL** | [Revisa si tu sitio tiene la falla CVE-2026-132165](drupal/) | — |
+| **HISTORIAL** | [Merge y rebase sin romper nada](historial/) | — |
+| **HILOS** | [Proceso e hilo, probados en tu computadora](hilos/) | `ids.py`, `memoria.py`, `caida.py` |
+| **PLAN** | [¿Tu consulta usa un índice?](plan/) | `indice.py` |
+| **TOKEN** | [Sesión y JWT: qué pasa al salir](token/) | `servidor.py`, `cliente.py` |
+| **PAQUETES** | [TCP y UDP en una red que falla](paquetes/) | `prueba.py`, `red_mala.sh` |
+| **POSTAL** | [Mira qué anota un servidor con GET y con POST](postal/) | `servidor.py`, `espia.py` |
+| **ACCESO** | [Prueba los errores 401 y 403](acceso/) | `servidor.py` |
+| **BOMBA** | [Bomba zip: cómo reconocerla y frenarla](bomba/) | — |
+| **EMOJI** | [Un emoji puede medir 7](emoji/) | — |
+| **FECHA** | [La fecha de un commit se puede cambiar](fecha/) | — |
+| **DISCO** | [Borraste un archivo grande y el disco sigue lleno](disco/) | `app.py` |
 
 ## Seguridad y privacidad
 
@@ -75,6 +86,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **ESCANEA** | [Lee un QR antes de abrirlo](escanea/) | `leer_qr.py` |
 | **PORTAL** | [Qué ve quien administra un WiFi público](portal/) | — |
 | **WIFI** | [Mira la clave de una red que ya guardaste](wifi/) | — |
+| **RELOJ** | [Tu código 2FA está bien y no entra](reloj/) | — |
 
 ## Bajar todo
 
