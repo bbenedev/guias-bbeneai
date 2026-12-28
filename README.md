@@ -54,6 +54,8 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **APAGAR** | [Prueba kill y kill -9 con un programa que guarda](apagar/) | `editor.py`, `terco.py`, `atrapar.py` |
 | **AGREGAR** | [Un símbolo o dos: `>` y `>>`, con pruebas](agregar/) | — |
 | **CENTAVOS** | [Float y Decimal en Python, con código](centavos/) | `suma.py`, `trampa.py`, `caja.py`, `medir.py`, `cerca.py` |
+| **COPIA** | [Copia superficial y copia profunda, con código](copia/) | `igual.py`, `superficial.py`, `ids.py`, `profunda.py`, `medir.py`, `simple.py`, `copia.js` |
+| **TRIPLE** | [`==` y `===` en JavaScript, con código](triple/) | `stock.js`, `iguales.js`, `raro.js`, `convertir.js`, `nulo.js` |
 
 ## Seguridad y privacidad
 
@@ -91,6 +93,8 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **PORTAL** | [Qué ve quien administra un WiFi público](portal/) | — |
 | **WIFI** | [Mira la clave de una red que ya guardaste](wifi/) | — |
 | **RELOJ** | [Tu código 2FA está bien y no entra](reloj/) | — |
+| **SESIONES** | [Mira quién tiene abierta tu cuenta de Instagram](sesiones/) | — |
+| **MODS** | [Cómo bajar mods sin que te roben la cuenta](mods/) | — |
 
 ## Bajar todo
 
