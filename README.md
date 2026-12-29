@@ -65,6 +65,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **CEROS** | [Número o texto en Python, con código](ceros/) | `telefono.py`, `datos.csv`, `postal.py`, `sumar.py`, `ordenar.py` |
 | **RASTRO** | [Sacar un archivo que Git ya guardaba](rastro/) | `preparar.sh` |
 | **JUNTOS** | [Await y Promise.all, con código](juntos/) | `lib.js`, `uno.js`, `juntos.js`, `error.js` |
+| **IMAGEN** | [PNG o JPG, con código](imagen/) | `dibujo.py`, `colores.py`, `pesos.py`, `foto.py`, `volver.py` |
+| **VACIOS** | [Buscar datos que faltan en SQL](vacios/) | `datos.sql`, `consulta.py`, `contar.sh`, `igual.sql`, `todos.sql`, `compara.sql`, `is.sql`, `distinto.sql`, `ciudades.sql` |
+| **LISTAS** | [forEach y map, con código](listas/) | `foreach.js`, `map.js`, `mostrar.js` |
 
 ## Seguridad y privacidad
 
@@ -108,6 +111,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **VOTO** | [Revisa si alguien más tiene abierto tu WhatsApp](voto/) | — |
 | **BACKUP** | [Tu lista del 1 de enero: segundo factor, copia probada y actualizaciones](backup/) | — |
 | **MAPA** | [Mira quién ve tu ubicación y apágala](mapa/) | — |
+| **VUELO** | [Tu pase de abordar sin regalar datos](vuelo/) | — |
 
 ## Bajar todo
 
