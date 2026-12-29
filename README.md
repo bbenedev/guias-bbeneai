@@ -56,6 +56,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **CENTAVOS** | [Float y Decimal en Python, con código](centavos/) | `suma.py`, `trampa.py`, `caja.py`, `medir.py`, `cerca.py` |
 | **COPIA** | [Copia superficial y copia profunda, con código](copia/) | `igual.py`, `superficial.py`, `ids.py`, `profunda.py`, `medir.py`, `simple.py`, `copia.js` |
 | **TRIPLE** | [`==` y `===` en JavaScript, con código](triple/) | `stock.js`, `iguales.js`, `raro.js`, `convertir.js`, `nulo.js` |
+| **LETRAS** | [Por qué se rompe la ñ: UTF-8 y Latin-1, con código](letras/) | `guardar.py`, `leer.py`, `bytes.py`, `emoji.py`, `arreglar.py` |
+| **PUERTA** | [127.0.0.1 y 0.0.0.0, con comandos](puerta/) | `probar.sh` |
+| **TABLAS** | [INNER JOIN y LEFT JOIN, con código](tablas/) | `datos.sql`, `consulta.py`, `clientes.sql`, `pedidos.sql`, `inner.sql`, `left.sql`, `faltan.sql`, `trampa.sql` |
 
 ## Seguridad y privacidad
 
@@ -95,6 +98,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **RELOJ** | [Tu código 2FA está bien y no entra](reloj/) | — |
 | **SESIONES** | [Mira quién tiene abierta tu cuenta de Instagram](sesiones/) | — |
 | **MODS** | [Cómo bajar mods sin que te roben la cuenta](mods/) | — |
+| **VIEJO** | [Antes de vender o regalar tu celular](viejo/) | — |
 
 ## Bajar todo
 
