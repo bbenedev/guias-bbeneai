@@ -59,6 +59,12 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **LETRAS** | [Por qué se rompe la ñ: UTF-8 y Latin-1, con código](letras/) | `guardar.py`, `leer.py`, `bytes.py`, `emoji.py`, `arreglar.py` |
 | **PUERTA** | [127.0.0.1 y 0.0.0.0, con comandos](puerta/) | `probar.sh` |
 | **TABLAS** | [INNER JOIN y LEFT JOIN, con código](tablas/) | `datos.sql`, `consulta.py`, `clientes.sql`, `pedidos.sql`, `inner.sql`, `left.sql`, `faltan.sql`, `trampa.sql` |
+| **VUELTAS** | [Var, let y const en JavaScript, con código](vueltas/) | `var.js`, `let.js`, `fuera.js`, `const.js` |
+| **BUSCAR** | [Lista y set en Python, con código](buscar/) | `buscar.py`, `repetidos.py`, `orden.py`, `memoria.py`, `cero.py` |
+| **AZAR** | [Random y secrets en Python, con código](azar/) | `adivinar.py`, `seguro.py`, `semilla.py`, `dado.py` |
+| **CEROS** | [Número o texto en Python, con código](ceros/) | `telefono.py`, `datos.csv`, `postal.py`, `sumar.py`, `ordenar.py` |
+| **RASTRO** | [Sacar un archivo que Git ya guardaba](rastro/) | `preparar.sh` |
+| **JUNTOS** | [Await y Promise.all, con código](juntos/) | `lib.js`, `uno.js`, `juntos.js`, `error.js` |
 
 ## Seguridad y privacidad
 
@@ -99,6 +105,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **SESIONES** | [Mira quién tiene abierta tu cuenta de Instagram](sesiones/) | — |
 | **MODS** | [Cómo bajar mods sin que te roben la cuenta](mods/) | — |
 | **VIEJO** | [Antes de vender o regalar tu celular](viejo/) | — |
+| **VOTO** | [Revisa si alguien más tiene abierto tu WhatsApp](voto/) | — |
+| **BACKUP** | [Tu lista del 1 de enero: segundo factor, copia probada y actualizaciones](backup/) | — |
+| **MAPA** | [Mira quién ve tu ubicación y apágala](mapa/) | — |
 
 ## Bajar todo
 
