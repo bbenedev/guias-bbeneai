@@ -68,6 +68,12 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **IMAGEN** | [PNG o JPG, con código](imagen/) | `dibujo.py`, `colores.py`, `pesos.py`, `foto.py`, `volver.py` |
 | **VACIOS** | [Buscar datos que faltan en SQL](vacios/) | `datos.sql`, `consulta.py`, `contar.sh`, `igual.sql`, `todos.sql`, `compara.sql`, `is.sql`, `distinto.sql`, `ciudades.sql` |
 | **LISTAS** | [forEach y map, con código](listas/) | `foreach.js`, `map.js`, `mostrar.js` |
+| **TRAER** | [git fetch y git pull, con comandos](traer/) | `preparar.sh` |
+| **PERMISO** | [644 y 755 en Linux](permiso/) | `hola.sh` |
+| **AHORRO** | [Lista o generador en Python, con código](ahorro/) | `lista.py`, `generador.py`, `dosveces.py`, `tercero.py` |
+| **GEMELOS** | [is y == en Python, con código](gemelos/) | `numeros.py`, `listas.py`, `misma.py`, `nada.py` |
+| **DESVIO** | [Redirección 301 y 302, con código](desvio/) | `servidor.js`, `prender.sh`, `apagar.sh` |
+| **DUPLICADOS** | [UNION y UNION ALL en SQL](duplicados/) | `datos.sql`, `consulta.py`, `suma-union.sql`, `suma-all.sql`, `union.sql`, `all.sql` |
 
 ## Seguridad y privacidad
 
@@ -112,6 +118,8 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **BACKUP** | [Tu lista del 1 de enero: segundo factor, copia probada y actualizaciones](backup/) | — |
 | **MAPA** | [Mira quién ve tu ubicación y apágala](mapa/) | — |
 | **VUELO** | [Tu pase de abordar sin regalar datos](vuelo/) | — |
+| **COBRO** | [Encuentra y cancela lo que ya no usas](cobro/) | — |
+| **PAPELERA** | [Borra una foto de verdad](papelera/) | — |
 
 ## Bajar todo
 

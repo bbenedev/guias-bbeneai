@@ -1,0 +1,3 @@
+SELECT * FROM enero
+UNION ALL
+SELECT * FROM febrero;
