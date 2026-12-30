@@ -74,6 +74,12 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **GEMELOS** | [is y == en Python, con código](gemelos/) | `numeros.py`, `listas.py`, `misma.py`, `nada.py` |
 | **DESVIO** | [Redirección 301 y 302, con código](desvio/) | `servidor.js`, `prender.sh`, `apagar.sh` |
 | **DUPLICADOS** | [UNION y UNION ALL en SQL](duplicados/) | `datos.sql`, `consulta.py`, `suma-union.sql`, `suma-all.sql`, `union.sql`, `all.sql` |
+| **ORDEN** | [Sort y sorted en Python, con código](orden/) | `perdi.py`, `misma.py`, `copia.py`, `texto.py` |
+| **CLIENTES** | [COUNT(*) y COUNT(columna) en SQL](clientes/) | `datos.sql`, `consulta.py`, `todos.sql`, `telefono.sql`, `tabla.sql`, `distintos.sql` |
+| **VOLUMEN** | [Valores por defecto en JavaScript: el cero cuenta](volumen/) | `barras.js`, `preguntas.js`, `falta.js`, `otros.js` |
+| **RESCATE** | [Recuperar commits borrados con git reflog](rescate/) | `preparar.sh` |
+| **VENTANA** | [Que tu tarea siga cuando cierras la ventana](ventana/) | `copia.sh`, `mal.sh`, `bien.sh`, `ventana.py` |
+| **ROPA** | [Fotos que no se deforman en tu página](ropa/) | `mal.html`, `cover.html`, `contain.html` |
 
 ## Seguridad y privacidad
 
@@ -120,6 +126,8 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **VUELO** | [Tu pase de abordar sin regalar datos](vuelo/) | — |
 | **COBRO** | [Encuentra y cancela lo que ya no usas](cobro/) | — |
 | **PAPELERA** | [Borra una foto de verdad](papelera/) | — |
+| **PERFIL** | [Hay una cuenta falsa con tus fotos](perfil/) | — |
+| **PANTALLA** | [Comparte sin mostrar tus mensajes](pantalla/) | — |
 
 ## Bajar todo
 
