@@ -141,3 +141,11 @@ git clone https://github.com/bbenedev/guias-bbeneai.git
 - Los ejemplos usan datos inventados y corren en tu propia computadora.
 
 Videos: [Instagram](https://www.instagram.com/bbeneai/) · [TikTok](https://www.tiktok.com/@bbeneai) · [YouTube](https://www.youtube.com/@bbeneai)
+
+## Código de los videos
+
+| Video | Carpeta |
+|---|---|
+| La estafa de MrBeast por dentro | [videos/estafa-mrbeast](videos/estafa-mrbeast/) |
+| Tengo tu IP | [videos/tengo-tu-ip](videos/tengo-tu-ip/) |
+| Backend seguro desde cero | [videos/backend](videos/backend/) |
