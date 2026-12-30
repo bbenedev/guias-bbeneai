@@ -1,0 +1,2 @@
+INSERT INTO sin_clave
+VALUES ('A-15', 8000);

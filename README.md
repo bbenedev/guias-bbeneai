@@ -80,6 +80,14 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **RESCATE** | [Recuperar commits borrados con git reflog](rescate/) | `preparar.sh` |
 | **VENTANA** | [Que tu tarea siga cuando cierras la ventana](ventana/) | `copia.sh`, `mal.sh`, `bien.sh`, `ventana.py` |
 | **ROPA** | [Fotos que no se deforman en tu página](ropa/) | `mal.html`, `cover.html`, `contain.html` |
+| **VERSIONES** | [Que funcione igual en la otra computadora](versiones/) | `cliente/.npmrc`, `cliente/package.json`, `cliente/pagina.js`, `registro.py` |
+| **FIESTA** | [Que una respuesta fallida no borre a las demás](fiesta/) | `invitados.js`, `all.js`, `settled.js` |
+| **SALVAVIDAS** | [Borrar sin miedo en una base de datos](salvavidas/) | `crear.py`, `correr.py`, `mal.sql`, `bien.sql`, `quedan.sql`, `rollback.sql`, `commit.sql` |
+| **DESCUENTO** | [Quién cambió esta línea, y qué decía antes](descuento/) | `preparar.sh`, `venta.py` |
+| **APUNTES** | [Agregar a un archivo sin borrar lo que tenía](apuntes/) | `apuntes.txt`, `seguro.sh` |
+| **CULPABLE** | [Encuentra el cambio que rompió todo](culpable/) | `abrir.sh`, `buscar.sh`, `preparar.sh` |
+| **UNICO** | [Que un pedido no se guarde dos veces](unico/) | `crear.py`, `correr.py`, `sin.sql`, `cuenta-sin.sql`, `tabla.sql`, `con.sql`, `calma.sql`, `cuenta-con.sql` |
+| **TILDES** | [Que los nombres se vean bien al abrir tu lista](tildes/) | `mal.py`, `bien.py`, `abrir.py` |
 
 ## Seguridad y privacidad
 
@@ -128,6 +136,10 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **PAPELERA** | [Borra una foto de verdad](papelera/) | — |
 | **PERFIL** | [Hay una cuenta falsa con tus fotos](perfil/) | — |
 | **PANTALLA** | [Comparte sin mostrar tus mensajes](pantalla/) | — |
+| **MASIVO** | [Escribir a muchos sin mostrar sus correos](masivo/) | `buzon.py`, `cc.py`, `cco.py` |
+| **AUTOR** | [Que tu trabajo lleve tu nombre](autor/) | — |
+| **VISITA** | [Un wifi para tus invitados](visita/) | — |
+| **RECORTE** | [Que tu captura no lleve de más](recorte/) | — |
 
 ## Bajar todo
 

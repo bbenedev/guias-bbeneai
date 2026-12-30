@@ -1,0 +1,6 @@
+{
+  "name": "tienda",
+  "dependencies": {
+    "precios": "^1.0.0"
+  }
+}

@@ -1,0 +1,2 @@
+INSERT INTO con_clave
+VALUES ('A-15', 8000);
