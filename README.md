@@ -88,6 +88,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **CULPABLE** | [Encuentra el cambio que rompió todo](culpable/) | `abrir.sh`, `buscar.sh`, `preparar.sh` |
 | **UNICO** | [Que un pedido no se guarde dos veces](unico/) | `crear.py`, `correr.py`, `sin.sql`, `cuenta-sin.sql`, `tabla.sql`, `con.sql`, `calma.sql`, `cuenta-con.sql` |
 | **TILDES** | [Que los nombres se vean bien al abrir tu lista](tildes/) | `mal.py`, `bien.py`, `abrir.py` |
+| **PREMIO** | [Ordena números en JavaScript](premio/) | `mal.js`, `orden.js`, `letras.js`, `bien.js` |
+| **CARRITO** | [Que cada persona tenga su lista](carrito/) | `mal.py`, `misma.py`, `bien.py` |
+| **VIAJE** | [Sigue una copia que se cortó](viaje/) | `preparar.sh`, `contar.sh`, `todo.sh`, `sigue.sh` |
 
 ## Seguridad y privacidad
 
@@ -140,6 +143,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **AUTOR** | [Que tu trabajo lleve tu nombre](autor/) | — |
 | **VISITA** | [Un wifi para tus invitados](visita/) | — |
 | **RECORTE** | [Que tu captura no lleve de más](recorte/) | — |
+| **PLANILLA** | [Que no viaje lo que ocultaste](planilla/) | — |
 
 ## Bajar todo
 
