@@ -91,6 +91,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **PREMIO** | [Ordena números en JavaScript](premio/) | `mal.js`, `orden.js`, `letras.js`, `bien.js` |
 | **CARRITO** | [Que cada persona tenga su lista](carrito/) | `mal.py`, `misma.py`, `bien.py` |
 | **VIAJE** | [Sigue una copia que se cortó](viaje/) | `preparar.sh`, `contar.sh`, `todo.sh`, `sigue.sh` |
+| **HORARIO** | [Que tu programa no te haga llegar una hora tarde](horario/) | `mal.py`, `bien.py`, `meses.py` |
+| **BODA** | [Dos comillas para no borrar la carpeta equivocada](boda/) | `preparar.sh`, `mal.sh`, `bien.sh`, `nombres.sh` |
+| **PAUSA** | [Guarda lo que está a medias y arregla lo urgente](pausa/) | `preparar.sh`, `arreglo.sh` |
 
 ## Seguridad y privacidad
 
@@ -144,6 +147,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **VISITA** | [Un wifi para tus invitados](visita/) | — |
 | **RECORTE** | [Que tu captura no lleve de más](recorte/) | — |
 | **PLANILLA** | [Que no viaje lo que ocultaste](planilla/) | — |
+| **ALQUILER** | [Revisa la casa antes de pagar](alquiler/) | — |
 
 ## Bajar todo
 
