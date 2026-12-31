@@ -94,6 +94,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **HORARIO** | [Que tu programa no te haga llegar una hora tarde](horario/) | `mal.py`, `bien.py`, `meses.py` |
 | **BODA** | [Dos comillas para no borrar la carpeta equivocada](boda/) | `preparar.sh`, `mal.sh`, `bien.sh`, `nombres.sh` |
 | **PAUSA** | [Guarda lo que está a medias y arregla lo urgente](pausa/) | `preparar.sh`, `arreglo.sh` |
+| **DIPLOMA** | [Cambia una palabra sin romper otras](diploma/) | `lista.txt`, `mal.py`, `bien.py` |
+| **CONTACTOS** | [Ordena una lista sin vaciarla](contactos/) | `preparar.sh`, `mal.sh`, `bien.sh` |
+| **CENA** | [Que el 5 de marzo no se vuelva 3 de mayo](cena/) | `mal.js`, `bien.js`, `veinticinco.js`, `guardar.js` |
 
 ## Seguridad y privacidad
 
@@ -148,6 +151,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **RECORTE** | [Que tu captura no lleve de más](recorte/) | — |
 | **PLANILLA** | [Que no viaje lo que ocultaste](planilla/) | — |
 | **ALQUILER** | [Revisa la casa antes de pagar](alquiler/) | — |
+| **AVISOS** | [Tu celular dice que tiene virus](avisos/) | — |
 
 ## Bajar todo
 
