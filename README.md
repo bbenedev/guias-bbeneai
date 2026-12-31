@@ -97,6 +97,9 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **DIPLOMA** | [Cambia una palabra sin romper otras](diploma/) | `lista.txt`, `mal.py`, `bien.py` |
 | **CONTACTOS** | [Ordena una lista sin vaciarla](contactos/) | `preparar.sh`, `mal.sh`, `bien.sh` |
 | **CENA** | [Que el 5 de marzo no se vuelva 3 de mayo](cena/) | `mal.js`, `bien.js`, `veinticinco.js`, `guardar.js` |
+| **SORTEO** | [Que nadie gane dos veces](sorteo/) | `personas.txt`, `mal.py`, `bien.py`, `mil.py`, `limpiar.py` |
+| **TORTA** | [La foto está, y tu página no la encuentra](torta/) | `preparar.sh`, `index.html`, `estilo.css`, `pedir.sh`, `revisar.py` |
+| **TURNO** | [Un buscador que encuentra con y sin tilde](turno/) | `turnos.txt`, `mal.py`, `simple.py`, `bien.py`, `ver.py` |
 
 ## Seguridad y privacidad
 
@@ -152,6 +155,7 @@ Cada guía se puede leer aquí mismo. Si tiene código, los archivos están en l
 | **PLANILLA** | [Que no viaje lo que ocultaste](planilla/) | — |
 | **ALQUILER** | [Revisa la casa antes de pagar](alquiler/) | — |
 | **AVISOS** | [Tu celular dice que tiene virus](avisos/) | — |
+| **LLAVES** | [Borra tus datos del auto alquilado](llaves/) | — |
 
 ## Bajar todo
 
